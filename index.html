@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+</head>
+
+<body>
+
+  <h1>1. Применяется к тегу h1 (вес 1)</h1>
+
+  <p class="title">Применяется для элементов с класомм .title, вес 10 </p>
+
+  <p id="main">3. Применяется к элементу с id="main" (вес 100)</p>
+
+  <p data-info="true">4. Применяется к элементу с атрибутом data-info (вес 10)</p>
+
+  <ul>
+    <li>6. Прямой потомок li внутри ul (селектор ul > li), вес 2</li>
+  </ul>
+
+  <h2 class="highlight">8. Применяется к h2.highlight (тег + класс), вес 11</h2>
+
+  <p>7. Первый параграф</p>
+  <p>7. Соседний параграф (селектор p + p), вес 2</p>
+
+  <section>
+    <p id="inside">10. Применяется к #inside внутри section (селектор section #inside), вес 101</p>
+  </section>
+
+  <div>
+    <span>5. Вложенный элемент span внутри div (селектор div span), вес 2</span>
+  </div>
+
+  <article>
+    <em>5. Вложенный селектор article em, вес 2</em>
+  </article>
+
+</body>
+
+</html>

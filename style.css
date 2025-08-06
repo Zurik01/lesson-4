@@ -1,0 +1,30 @@
+h1 {
+  background-color: lightsalmon;
+}
+.title {
+ background-color: lightskyblue;
+}
+#main {
+  background-color: lightgreen;
+}
+p[data-info="true"] {
+  background-color: limegreen;
+}
+ul > li {
+  background-color: lightcoral;
+}
+h2.highlight {
+  background-color: rgba(85, 15, 225, 0.785);
+}
+p + p {
+  background-color: rgb(153, 153, 19);
+}
+p#inside {
+  background-color: rgb(255, 153, 0);
+}
+div > span {
+  background-color: rgb(255, 0, 0);
+}
+article em {
+  background-color: rgb(0, 255, 0);
+}
